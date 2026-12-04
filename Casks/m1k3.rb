@@ -11,8 +11,8 @@
 # linked, `m1k3 status` answered the running app, uninstall unlinked it cleanly.
 # Confidence now 0.85.
 cask "m1k3" do
-  version "2026.12.03"
-  sha256 "1236f08845de508307643fedf53fffad553a0f5e279400791493a3327cbabe4c"
+  version "2026.12.04"
+  sha256 "9d71acb7d7de3a9c0995b7ec3c37d860a13a37650021043a56fd448f9f745f95"
 
   url "https://github.com/Round-Tower/M1K3/releases/download/#{version}/M1K3.dmg"
   name "M1K3"
